@@ -225,11 +225,11 @@ export default function HomePage() {
     <main>
       {/* HERO: flagship video background with dark blue shade down-to-up and clean 2-line title */}
       <section className="hero" aria-labelledby="hero-h">
-        {/* Clickable video overlay linking to Langar campaign */}
+        {/* Clickable video overlay: goes where the title does (Home Hero → title link in the admin) */}
         <Link
-          href="/campaigns/langar-sewa"
+          href={hero.titleLink || '/campaigns/langar-sewa'}
           className="hero-video-link"
-          aria-label="Support Langar Sewa campaign"
+          aria-label={hero.line1 || 'Support our campaign'}
         />
 
         {/* Background Video */}
