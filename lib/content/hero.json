@@ -4,12 +4,12 @@
   "posterUrl": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795949570859-6b75900a.jpg?alt=media&token=c4051f6e-34b0-4c48-97ec-9f8e6a846850",
   "desktopImages": [],
   "mobileImages": [],
-  "line1": "Warmth For All. Seva For All.",
-  "line2": "",
+  "line1": "Mission Garmahat.",
+  "line2": "Relief For All. Sewa For All",
   "titleLink": "/campaigns/mission-garmahat",
   "scrollText": "Scroll down",
   "scrollLink": "#emergencies",
   "showSoundButton": true,
-  "overlayOpacity": 40,
+  "overlayOpacity": 43,
   "slideSeconds": 5
 }

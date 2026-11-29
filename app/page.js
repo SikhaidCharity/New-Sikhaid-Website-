@@ -8,7 +8,7 @@ import Lightbox from '@/components/Lightbox';
 import IndiaMap from '@/components/IndiaMap';
 import ImpactDashboard from '@/components/ImpactDashboard';
 import CelebritySupportSection from '@/components/CelebritySupportSection';
-import { IMG, allCampaigns, campaigns } from '@/lib/data';
+import { allCampaigns, campaigns } from '@/lib/data';
 import hero from '@/lib/content/hero.json';
 import home from '@/lib/content/home.json';
 
@@ -250,9 +250,9 @@ export default function HomePage() {
               loop
               muted={isMuted}
               playsInline
-              // The video's own first frame while it loads (videos in public/assets have a matching .jpg),
-              // so the page never flashes a different photo before the video starts.
-              poster={hero.posterUrl || (hero.videoUrl?.startsWith('/assets/') ? hero.videoUrl.replace(/\.mp4$/, '.jpg') : IMG.food)}
+              // A frame of the video itself while it loads (admin Poster Image, or the matching .jpg next to
+              // videos in public/assets). Never an unrelated photo: with no poster the banner stays dark.
+              poster={hero.posterUrl || (hero.videoUrl?.startsWith('/assets/') ? hero.videoUrl.replace(/\.mp4$/, '.jpg') : undefined)}
               preload="auto"
               src={hero.videoUrl}
             />

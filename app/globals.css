@@ -910,6 +910,7 @@ table.data td { padding: 16px; border-top: 1px solid var(--line); font-variant-n
   overflow: hidden;
   z-index: -2;
   pointer-events: none;
+  background: #0b1a33;
 }
 
 .hero-video-bg video {
