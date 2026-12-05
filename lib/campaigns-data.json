@@ -18,7 +18,6 @@
       "Mission Garmahat is SikhAid's winter seva for them. Our volunteers go out on night cold-wave drives and door to door in slums and villages, wrapping elders and children in heavy blankets and handing families shawls, caps and socks. We look for those who are easy to miss: the grandmother sleeping alone at the bus stand, the children huddled beside a dying fire.",
       "Garmahat means warmth, and that is what every gift carries. A blanket given in December is used every night until spring, and often for winters after. Your support lets us reach more elders and children before the coldest nights arrive, so that no one has to face the winter alone."
     ],
-    "quote": "A heavy blanket on a cold-wave night is not comfort. For an elder on a pavement or a child in a slum, it is protection from the cold, and proof that someone stopped for them.",
     "quoteAuthor": "Mission Garmahat Seva Team",
     "raised": 154078,
     "goal": 1500000,
@@ -30,14 +29,14 @@
     ],
     "statsFrom": "2026-11-21T05:21:20.985Z",
     "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795600623362-78c13e2f.webp?alt=media&token=81eb74dd-c4be-4f17-bbe1-a550c66661d0",
-    "updatedAt": "2026-11-25T09:57:07.462Z"
+    "quote": "A heavy blanket on a cold wave night is not comfort. For an elder on a pavement or a child in a slum, it is protection from the cold, and proof that someone stopped for them.",
+    "updatedAt": "2026-12-05T18:08:49.708Z"
   },
   {
     "publishStatus": "published",
     "slug": "mission-garmahat-children",
     "title": "Mission Garmahat – Children",
     "short": "Garmahat Children",
-    "subtitle": "Warmth for children in need this winter",
     "tagText": "Winter Seva for Children",
     "type": "community",
     "group": "Emergency",
@@ -45,7 +44,6 @@
     "location": "Pan-India",
     "status": "Ongoing",
     "urgent": false,
-    "blurb": "Tonight a child will sleep on a cold floor in a slum, an anath ashram or a hospital ward with nothing but a thin sheet. Mission Garmahat – Children brings heavy blankets and warm clothes to poor and orphaned children across India, so that no child falls ill or is lost to the winter cold.",
     "quote": "A child should never have to learn what a freezing night feels like. One warm blanket can keep a little one safe until spring.",
     "quoteAuthor": "Mission Garmahat Seva Team",
     "raised": 0,
@@ -76,25 +74,28 @@
     "createdAt": "2026-12-05T17:39:24.453Z",
     "stockPhotos": true,
     "storyOverride": {
-      "p1": "Winter is hardest on the smallest. Tonight, somewhere in India, a little boy is warming his hands over a fire of scraps because he has no sweater. A girl in an anath ashram is pulling a thin sheet over her younger brother and lying awake herself. In slums, on railway platforms and in hospital wards, children in thin clothes sleep on cold floors with the wind coming through the door. For them a cold wave is not just a cold night. It brings fever, pneumonia and hypothermia, and every winter it takes children that one warm blanket could have protected.",
       "img1": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fire-1796492288198.webp?alt=media&token=c72b52b2-bad9-4e3e-a16f-4e2e4918b78a",
       "img1Tag": "Winter Need",
       "img1Caption": "A child warming his hands over a small fire on a winter night",
-      "p2": "Mission Garmahat – Children is SikhAid’s winter seva for these children. Our volunteers go to orphanages, night shelters, slums and villages, and to the places where children fall ill or die in the cold, and wrap each child in a heavy blanket with warm clothes for the weeks ahead. We look for the ones who are easiest to miss: the child with no parents to ask for help, the baby whose mother has only one shawl.",
       "img2": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fog-1796492291499.webp?alt=media&token=c24aeaeb-0054-4f81-9b1d-ab6034cc6e9c",
       "img2Tag": "Cold Mornings",
       "img2Caption": "Children out on a cold, foggy winter morning",
       "img3": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-cap-1796492294132.webp?alt=media&token=945445be-f262-4af8-a015-0b0bf2218948",
       "img3Tag": "Little Ones",
       "img3Caption": "The youngest feel the cold the most",
-      "p3": "Garmahat means warmth, and that is what your gift carries. ₹800 keeps one child warm all winter; ₹6,000 keeps ten. A blanket handed over in December is used every night until spring. It means a child who sleeps instead of shivering, and wakes up well enough to play and go to school. This winter, let no child face the cold alone. Be their Garmahat."
+      "p1": "Winter is hardest on the smallest.\n\nTonight, somewhere in India, a little boy is warming his hands over a fire of scraps because he has no sweater. A girl in an anath ashram is pulling a thin sheet over her younger brother and lying awake herself.\n\nIn slums, on railway platforms and in hospital wards, children in thin clothes sleep on cold floors with the wind coming through the door.\n\nFor them a cold wave is not just a cold night. It brings fever, pneumonia and hypothermia, and every winter it takes children that one warm blanket could have protected.",
+      "p2": "Mission Garmahat for Children is SikhAid’s winter seva for them.\n\nOur volunteers go to orphanages, night shelters, slums and villages, and to the places where children fall ill or die in the cold. We wrap each child in a heavy blanket and give them warm clothes for the weeks ahead.\n\nWe look for the ones who are easiest to miss: the child with no parents to ask for help, the baby whose mother has only one shawl.",
+      "p3": "Garmahat means warmth, and that is what your gift carries.\n\n₹800 keeps one child warm all winter, and ₹6,000 keeps ten. A blanket handed over in December is used every night until spring.\n\nIt means a child who sleeps instead of shivering, and wakes up well enough to play and go to school.\n\nThis winter, let no child face the cold alone. Be their Garmahat."
     },
+    "blurb": "Tonight a child will sleep on a cold floor in a slum, an anath ashram or a hospital ward with nothing but a thin sheet. Mission Garmahat for Children brings heavy blankets and warm clothes to poor and orphaned children across India, so that no child falls ill or is lost to the winter cold.",
     "story": [
       "Winter is hardest on the smallest. Across India, children in slums, on railway platforms and in anath ashrams spend freezing nights in thin clothes, often on bare floors. Every cold wave brings fever, pneumonia and hypothermia, and every winter some of these children do not see the spring.",
-      "Mission Garmahat – Children is SikhAid’s winter seva for them. Our volunteers reach orphanages, night shelters, slums and the places where children fall ill or die in the cold, and wrap each child in a heavy blanket with warm clothes for the weeks ahead.",
+      "Mission Garmahat for Children is SikhAid’s winter seva for them. Our volunteers reach orphanages, night shelters, slums and the places where children fall ill or die in the cold, and wrap each child in a heavy blanket with warm clothes for the weeks ahead.",
       "₹800 keeps one child warm through the winter, and ₹6,000 keeps ten. A blanket given in December is used every night until spring. Your gift is the difference between a night of shivering and a night of sleep. This winter, be their Garmahat."
     ],
-    "updatedAt": "2026-12-05T17:45:37.111Z"
+    "storyHeading": "No Child Should Shiver Through This Winter",
+    "subtitle": "Your contribution gives one child a heavy blanket and warm clothes",
+    "updatedAt": "2026-12-05T18:06:07.111Z"
   },
   {
     "publishStatus": "published",
@@ -191,7 +192,13 @@
         "verified": "Route Expansion Verified"
       }
     ],
-    "updatedAt": "2026-12-05T17:39:24.453Z"
+    "updatedAt": "2026-12-05T18:03:33.221Z",
+    "storyOverride": {
+      "p1": "In the shadow of thriving cities and across the dry rural districts of India, hunger is a daily reality for hundreds of thousands of people.\n\nFor daily wage labourers, migrant construction workers, widowed mothers, orphaned children and elders with no one to care for them, rising food prices make even one nutritious meal a daily struggle.\n\nIn slums and along railway lines, families often eat whatever scraps they can find, or skip meals entirely so that their youngest can eat something before sleep.\n\nHunger takes from children the nutrition they need to grow, learn and fight off illness. For elders and people with disabilities who have no one to rely on, it brings weakness and painful loneliness.\n\nIn an age of plenty, people going to bed on empty stomachs is a crisis of compassion, and it calls on all of us to act.",
+      "p2": "To fight this hunger and give every struggling person their dignity back, SikhAid serves community langar and distributes dry rations across India.\n\nOur seva is rooted in Guru ka Langar, a tradition more than 500 years old, where wholesome food is cooked and served to everyone without condition, whatever their faith, caste, gender or background.\n\nEvery hot meal has fresh chapatis, dal, seasonal vegetables and clean drinking water, cooked with care and devotion by our volunteers.\n\nBesides daily langar outside government hospitals, railway shelters and poor bastis, we deliver monthly ration kits to families in need: grains, pulses, cooking oil, salt, sugar, tea and spices, enough to feed a family for a month.\n\nEvery distribution is done with humility and respect, so that people receive food not as charity, but as their right.",
+      "p3": "SikhAid’s hunger relief is built on one simple belief: no one within our reach should ever go hungry.\n\nWe work with local volunteers to find the people who cannot come to a langar themselves, such as elders who cannot leave home, patients confined to bed and widows struggling alone, and we take the food to their door.\n\nGuided by Sarbat da Bhala, the wellbeing of all, every rupee you give goes to buying food and serving meals to those who need them most.",
+      "img1Caption": "Hot, nutritious meals served every day to daily wage labourers and families across India"
+    }
   },
   {
     "publishStatus": "published",
@@ -225,7 +232,6 @@
     "slug": "guru-nanak-dev-ji-chardi-kala-sports-academy",
     "title": "Guru Nanak Dev Ji Chardi Kala Sports Academy",
     "short": "Guru",
-    "subtitle": "A Premium Multi-Sport Destination for Punjab's Next Champions",
     "tagText": "Sports Mission",
     "type": "youth",
     "group": "Youth",
@@ -246,7 +252,9 @@
     "days": null,
     "tone": "#1E4D6B",
     "img": "https://i.ibb.co/HLx9CLTS/mobile-new.png",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "subtitle": "A Premium Multi Sport Destination for Punjab's Next Champions",
+    "updatedAt": "2026-12-05T18:08:49.708Z"
   },
   {
     "publishStatus": "published",
@@ -261,7 +269,6 @@
     "location": "Odisha & Rural India",
     "status": "Ongoing",
     "urgent": false,
-    "blurb": "Education Aid is an initiative by sikhaid to ensure that every child and youth in India has access to quality education, digital learning, and skill development opportunities. The project focuses on bridging learning gaps in rural and tribal areas by supporting underprivileged students with educational materials, digital tools, scholarships, and community learning programs. Through partnerships with schools, teachers, and local communities, Sikhaid aims to create a brighter and more equitable future—where education becomes a tool for empowerment, not privilege.",
     "story": [
       "Education Aid is a flagship initiative dedicated to transforming education in the rural and tribal regions of Odisha. The project aims to bridge the learning gap by providing access to quality education, digital tools, and skill-based learning for children and youth who are often left behind. Through school support programs, community learning centers, and digital literacy drives, Sikhaid empowers students to dream beyond barriers and build a brighter future. The initiative not only focuses on classroom learning but also nurtures life skills, values, and confidence—creating self-reliant, informed, and capable rural citizens.",
       "Improve access to quality education in rural and tribal communities",
@@ -288,8 +295,9 @@
     "minAmount": 100,
     "ctaText": "Donate Now",
     "donateColor": "#1A237E",
-    "updatedAt": "2026-11-11T07:19:02.629Z",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "blurb": "Education Aid is an initiative by sikhaid to ensure that every child and youth in India has access to quality education, digital learning, and skill development opportunities. The project focuses on bridging learning gaps in rural and tribal areas by supporting underprivileged students with educational materials, digital tools, scholarships, and community learning programs. Through partnerships with schools, teachers, and local communities, Sikhaid aims to create a brighter and more equitable future, where education becomes a tool for empowerment, not privilege.",
+    "updatedAt": "2026-12-05T18:08:49.707Z"
   },
   {
     "publishStatus": "published",
@@ -343,7 +351,6 @@
       "SikhAid Charitable Trust",
       "Serving Humanity. Saving Lives. Spreading Hope."
     ],
-    "quote": "Your support provides emergency relief to families affected by Nepal’s flash floods including dry ration kits, clean drinking water, ready-to-eat meals, blankets, hygiene essentials, and other life-saving supplies.",
     "quoteAuthor": "SikhAid Disaster Response Cell",
     "raised": 2265000,
     "goal": 3000000,
@@ -351,7 +358,9 @@
     "days": 18,
     "tone": "#34506E",
     "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/Nepal-flash-floods-image.webp?alt=media&token=9d9c43a3-2ca2-49b0-8125-3c7ed52fa044",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Your support provides emergency relief to families affected by Nepal’s flash floods including dry ration kits, clean drinking water, ready to eat meals, blankets, hygiene essentials, and other life saving supplies.",
+    "updatedAt": "2026-12-05T18:08:49.708Z"
   },
   {
     "publishStatus": "published",
@@ -400,7 +409,6 @@
       "SikhAid Charitable Trust",
       "Serving Humanity. Saving Lives. Spreading Hope."
     ],
-    "quote": "Your support can bring immediate relief to flood-affected families in Bihar. Every contribution helps provide dry ration kits, clean drinking water, freshly prepared meals, emergency shelter materials, blankets, hygiene kits, and other essential supplies to communities struggling to recover from the floods.",
     "quoteAuthor": "Bihar Relief Team Coordinator",
     "raised": 1840000,
     "goal": 2500000,
@@ -408,7 +416,9 @@
     "days": 12,
     "tone": "#3E5872",
     "img": "https://i.ibb.co/N2XnqzfF/849796-65687-siwzzsrvzy-1503382223.jpg",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Your support can bring immediate relief to flood affected families in Bihar. Every contribution helps provide dry ration kits, clean drinking water, freshly prepared meals, emergency shelter materials, blankets, hygiene kits, and other essential supplies to communities struggling to recover from the floods.",
+    "updatedAt": "2026-12-05T18:08:49.707Z"
   },
   {
     "publishStatus": "published",
@@ -479,7 +489,6 @@
       "SikhAid Charitable Trust",
       "Serving Humanity. Saving Lives. Spreading Hope."
     ],
-    "quote": "Your Support funds dry ration and essential food supplies, clean drinking water, ready-to-eat meals, well purification kits, and rebuilding materials for displaced families returning home.",
     "quoteAuthor": "Assam Field Volunteer",
     "raised": 1410000,
     "goal": 2000000,
@@ -487,7 +496,9 @@
     "days": 21,
     "tone": "#46607A",
     "img": "https://i.ibb.co/h1CgrFcx/DSC-3853.webp",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Your Support funds dry ration and essential food supplies, clean drinking water, ready to eat meals, well purification kits, and rebuilding materials for displaced families returning home.",
+    "updatedAt": "2026-12-05T18:08:49.704Z"
   },
   {
     "publishStatus": "published",
@@ -516,7 +527,6 @@
       "Phase 3: Rebuilding Lives",
       "Our next mission is to rebuild homes, schools, and community spaces — creating safer, stronger foundations for the future. Together with local partners, we aim to help Punjab rise again."
     ],
-    "quote": "When floodwaters devastated Punjab, SikhAid stood shoulder-to-shoulder with our farming communities. We provide hot meals, clear sand-silted fields, and supply free seeds so families can revive their livelihoods with dignity.",
     "quoteAuthor": "Punjab Seva Wing",
     "raised": 3120000,
     "goal": 4000000,
@@ -524,7 +534,9 @@
     "days": 14,
     "tone": "#2B4D6F",
     "img": "https://i.ibb.co/B20Q7cBV/Hero1.jpg",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "When floodwaters devastated Punjab, SikhAid stood shoulder to shoulder with our farming communities. We provide hot meals, clear sand silted fields, and supply free seeds so families can revive their livelihoods with dignity.",
+    "updatedAt": "2026-12-05T18:08:49.709Z"
   },
   {
     "publishStatus": "published",
@@ -632,7 +644,6 @@
       "Sikhaid rural sanitation drive is a step towards cleaner villages, healthier lives, and restored dignity.",
       "“Clean surroundings, healthy communities, brighter futures.”"
     ],
-    "quote": "Sanitation is about basic human dignity, privacy, and hygiene — especially for rural women and daughters. Building clean household toilets transforms community health from the ground up.",
     "quoteAuthor": "Sanitation Mission Lead",
     "raised": 890000,
     "goal": 1600000,
@@ -640,7 +651,9 @@
     "days": null,
     "tone": "#38736B",
     "img": "https://cf-images.assettype.com/down-to-earth%2Fimport%2Flibrary%2Flarge%2F2018-03-28%2F0.15608900_1522239934_toilets---vikas-choudhary.jpg?w=1024&auto=format%2Ccompress&fit=max",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Sanitation is about basic human dignity, privacy, and hygiene, especially for rural women and daughters. Building clean household toilets transforms community health from the ground up.",
+    "updatedAt": "2026-12-05T18:08:49.709Z"
   },
   {
     "publishStatus": "published",
@@ -655,12 +668,10 @@
     "location": "Odisha",
     "status": "Ongoing",
     "urgent": false,
-    "blurb": "Project Udaan is an initiative by Sewa Sikhaid dedicated to empowering women through skill development, education, and self-reliance. The project aims to provide women—especially from rural and underserved communities—with practical training, financial literacy, and emotional support to help them achieve economic independence and personal growth.\nThrough community workshops, mentorship, and entrepreneurship support, Udaan helps women gain confidence, discover their potential, and take flight toward a life of dignity, equality, and opportunity.\nUdaan stands for freedom — the freedom to dream, to learn, and to lead.",
     "story": [
       "Project Udaan by Sikhaid NGO is a women empowerment initiative that helps women—especially from rural and underserved communities—gain the skills, confidence, and opportunities to become self-reliant. Through training in livelihood skills, digital and financial literacy, entrepreneurship, and personal development, Udaan enables women to achieve economic independence and social dignity.",
       "The project embodies its name, Udaan — a flight toward freedom, growth, and a brighter future for every woman."
     ],
-    "quote": "Udaan gives wings to young girls and marginalized women through vocational tailoring, digital skills, and financial literacy, helping them become confident, self-reliant pillars of their families.",
     "quoteAuthor": "Project Udaan Mentor",
     "raised": 420000,
     "goal": 800000,
@@ -668,7 +679,10 @@
     "days": null,
     "tone": "#8C4358",
     "img": "/sikhaidLogo.png",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Udaan gives wings to young girls and marginalized women through vocational tailoring, digital skills, and financial literacy, helping them become confident, self reliant pillars of their families.",
+    "blurb": "Project Udaan is an initiative by Sewa Sikhaid dedicated to empowering women through skill development, education, and self reliance. The project aims to provide women, especially from rural and underserved communities, with practical training, financial literacy, and emotional support to help them achieve economic independence and personal growth.\nThrough community workshops, mentorship, and entrepreneurship support, Udaan helps women gain confidence, discover their potential, and take flight toward a life of dignity, equality, and opportunity.\nUdaan stands for freedom, the freedom to dream, to learn, and to lead.",
+    "updatedAt": "2026-12-05T18:08:49.710Z"
   },
   {
     "publishStatus": "published",
@@ -687,7 +701,6 @@
     "story": [
       "During the winter months, dense fog frequently blankets North India, drastically reducing visibility and making travel extremely dangerous. To improve road safety in these conditions, our foundation distributes 3M high-reflective radium stickers to truck and auto drivers. These stickers significantly increase vehicle visibility at night and in fog, helping prevent accidents. In addition, each winter, we also provide cycle safety lights to daily wage earners, ensuring they can travel safely even in the thickest fog."
     ],
-    "quote": "Every preventable highway tragedy steals a provider from their family. Our Road Safety initiative installs reflector tapes on rural carts, provides helmets, and trains first-responders.",
     "quoteAuthor": "Road Safety Initiative Team",
     "raised": 310000,
     "goal": 600000,
@@ -695,7 +708,9 @@
     "days": null,
     "tone": "#4A5B73",
     "img": "/sikhaidLogo.png",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Every preventable highway tragedy steals a provider from their family. Our Road Safety initiative installs reflector tapes on rural carts, provides helmets, and trains first responders.",
+    "updatedAt": "2026-12-05T18:08:49.709Z"
   },
   {
     "publishStatus": "published",
@@ -768,7 +783,6 @@
     "location": "Punjab & Haryana",
     "status": "Ongoing",
     "urgent": false,
-    "blurb": "SikhAid Farmer First  is an initiative by Sikhaid Charitable Trust focused on supporting small and marginal farmers in rural Odisha through essential resources, flood relief, and sustainable farming support. The campaign aims to help farmers rebuild their livelihoods, improve productivity, and ensure long-term stability with dignity.\n",
     "story": [
       "Sikh Aid Farmer First is a dedicated initiative focused on supporting small and marginal farmers in rural Odisha. Farmers face continuous challenges such as floods, unpredictable weather, rising costs, and limited access to resources.",
       "This campaign is designed to provide direct relief, essential farming support, and long-term solutions so that farmers can rebuild their lives and sustain their livelihoods with dignity.",
@@ -804,7 +818,6 @@
       "Sikhaid Farmer First is a commitment to stand with those who sustain us all.",
       "“When farmers rise, the nation thrives.”"
     ],
-    "quote": "The farmer feeds the entire nation, but when crisis strikes, who feeds the farmer? Project Farmer First provides certified seeds, bio-fertilizers, and emergency relief to keep our Annadatas standing tall.",
     "quoteAuthor": "Project Farmer First Coordinator",
     "raised": 1350000,
     "goal": 2200000,
@@ -812,7 +825,10 @@
     "days": null,
     "tone": "#5C6F40",
     "img": "https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYWZlZmM1MTIwLTMzYjItMTFmMS05ZGQ1LWQzMjE0NmQ0Njk2MC5qcGc=",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "The farmer feeds the entire nation, but when crisis strikes, who feeds the farmer? Project Farmer First provides certified seeds, bio fertilizers, and emergency relief to keep our Annadatas standing tall.",
+    "blurb": "SikhAid Farmer First  is an initiative by Sikhaid Charitable Trust focused on supporting small and marginal farmers in rural Odisha through essential resources, flood relief, and sustainable farming support. The campaign aims to help farmers rebuild their livelihoods, improve productivity, and ensure long term stability with dignity.\n",
+    "updatedAt": "2026-12-05T18:08:49.709Z"
   },
   {
     "publishStatus": "published",
@@ -827,14 +843,12 @@
     "location": "Punjab",
     "status": "Ongoing",
     "urgent": false,
-    "blurb": "Project Chardikala by SikhAid is a Punjab-based initiative dedicated to uplifting communities through healthcare, women’s empowerment, sustainable livelihoods, and farmer support. Guided by the spirit of Chardi Kala ever-rising optimism and selfless service we strive to build a healthier, stronger, and more resilient Punjab",
     "story": [
       "Project Chardikala is a flagship initiative of SikhAid dedicated to uplifting and empowering the people of Punjabthrough holistic community development. Rooted in the Sikh principles of Seva (selfless service) and Chardi Kala (ever-rising spirit and optimism), the project focuses on four key pillars — Healthcare, Women Empowerment, Livelihood, and Farmers’ Welfare.",
       "Through these pillars, SikhAid aims to create sustainable change, strengthen rural communities, and ensure every individual in Punjab has the opportunity to live with dignity, health, and hope.",
       "To build a resilient, healthy, and empowered Punjab where communities thrive in the spirit of Chardi Kala — with optimism, compassion, and collective progress.",
       "To uplift marginalized communities in Punjab through accessible healthcare, empowerment of women, sustainable livelihoods, and support for farmers, guided by the principles of Seva and Sarbat da Bhala (welfare of all)."
     ],
-    "quote": "Chardikala represents the eternal, undaunted Sikh spirit. We uplift rural Punjab through vocational skills, sports, anti-substance counseling, and family sustenance so communities flourish anew.",
     "quoteAuthor": "Chardikala Punjab Mission Lead",
     "raised": 670000,
     "goal": 1200000,
@@ -842,7 +856,10 @@
     "days": null,
     "tone": "#7B5E28",
     "img": "https://i.ibb.co/93cBtgnH/CHARDIKALA-LOGO-7-01.jpg",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Chardikala represents the eternal, undaunted Sikh spirit. We uplift rural Punjab through vocational skills, sports, anti substance counseling, and family sustenance so communities flourish anew.",
+    "blurb": "Project Chardikala by SikhAid is a Punjab based initiative dedicated to uplifting communities through healthcare, women’s empowerment, sustainable livelihoods, and farmer support. Guided by the spirit of Chardi Kala ever rising optimism and selfless service we strive to build a healthier, stronger, and more resilient Punjab",
+    "updatedAt": "2026-12-05T18:08:49.709Z"
   },
   {
     "publishStatus": "published",
@@ -953,7 +970,6 @@
       "On the healthcare front, SikhAid organizes mobile medical camps, offering basic checkups, treatments, and free medicines in underserved areas. Their ambulance services extend emergency support to communities lacking access to transport.",
       "SikhAid also manages a nationwide blood donation network, bridging urgent gaps in critical cases. These initiatives reflect a holistic approach to seva - uplifting minds, healing bodies, and saving lives with quiet determination."
     ],
-    "quote": "Whenever a human being in our society cries out for help — whether medical emergencies, accident transports, or sudden bereavement — SikhAid answers the call guided by the timeless principle of Sarbat da Bhala.",
     "quoteAuthor": "General Seva Wing",
     "raised": 1800000,
     "goal": 1800000,
@@ -961,6 +977,8 @@
     "days": null,
     "tone": "#4A5B73",
     "img": "https://i.ibb.co/F4YZrjZR/174.png",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "quote": "Whenever a human being in our society cries out for help, whether medical emergencies, accident transports, or sudden bereavement, SikhAid answers the call guided by the timeless principle of Sarbat da Bhala.",
+    "updatedAt": "2026-12-05T18:08:49.708Z"
   }
 ]
