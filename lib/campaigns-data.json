@@ -46,11 +46,6 @@
     "status": "Ongoing",
     "urgent": false,
     "blurb": "Tonight a child will sleep on a cold floor in a slum, an anath ashram or a hospital ward with nothing but a thin sheet. Mission Garmahat – Children brings heavy blankets and warm clothes to poor and orphaned children across India, so that no child falls ill or is lost to the winter cold.",
-    "story": [
-      "Winter is hardest on the smallest. Across India, children in slums, on railway platforms and in anath ashrams spend freezing nights in thin clothes, often on bare floors. Every cold wave brings fever, pneumonia and hypothermia, and every winter some of these children do not see the spring.",
-      "Mission Garmahat – Children is SikhAid’s winter seva for them. Our volunteers reach orphanages, night shelters, slums and the places where children fall ill or die in the cold, and wrap each child in a heavy blanket with warm clothes for the weeks ahead.",
-      "₹800 keeps one child warm through the winter, and ₹5,000 keeps seven. A blanket given in December is used every night until spring. Your gift is the difference between a night of shivering and a night of sleep. This winter, be their Garmahat."
-    ],
     "quote": "A child should never have to learn what a freezing night feels like. One warm blanket can keep a little one safe until spring.",
     "quoteAuthor": "Mission Garmahat Seva Team",
     "raised": 0,
@@ -77,6 +72,9 @@
         "tag": "Little Ones"
       }
     ],
+    "statsFrom": "2026-12-05T17:39:24.453Z",
+    "createdAt": "2026-12-05T17:39:24.453Z",
+    "stockPhotos": true,
     "storyOverride": {
       "p1": "Winter is hardest on the smallest. Tonight, somewhere in India, a little boy is warming his hands over a fire of scraps because he has no sweater. A girl in an anath ashram is pulling a thin sheet over her younger brother and lying awake herself. In slums, on railway platforms and in hospital wards, children in thin clothes sleep on cold floors with the wind coming through the door. For them a cold wave is not just a cold night. It brings fever, pneumonia and hypothermia, and every winter it takes children that one warm blanket could have protected.",
       "img1": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fire-1796492288198.webp?alt=media&token=c72b52b2-bad9-4e3e-a16f-4e2e4918b78a",
@@ -86,15 +84,17 @@
       "img2": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fog-1796492291499.webp?alt=media&token=c24aeaeb-0054-4f81-9b1d-ab6034cc6e9c",
       "img2Tag": "Cold Mornings",
       "img2Caption": "Children out on a cold, foggy winter morning",
-      "p3": "Garmahat means warmth, and that is what your gift carries. ₹800 keeps one child warm all winter; ₹5,000 keeps seven. A blanket handed over in December is used every night until spring. It means a child who sleeps instead of shivering, and wakes up well enough to play and go to school. This winter, let no child face the cold alone. Be their Garmahat.",
       "img3": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-cap-1796492294132.webp?alt=media&token=945445be-f262-4af8-a015-0b0bf2218948",
       "img3Tag": "Little Ones",
-      "img3Caption": "The youngest feel the cold the most"
+      "img3Caption": "The youngest feel the cold the most",
+      "p3": "Garmahat means warmth, and that is what your gift carries. ₹800 keeps one child warm all winter; ₹6,000 keeps ten. A blanket handed over in December is used every night until spring. It means a child who sleeps instead of shivering, and wakes up well enough to play and go to school. This winter, let no child face the cold alone. Be their Garmahat."
     },
-    "statsFrom": "2026-12-05T17:39:24.453Z",
-    "createdAt": "2026-12-05T17:39:24.453Z",
-    "updatedAt": "2026-12-05T17:39:24.453Z",
-    "stockPhotos": true
+    "story": [
+      "Winter is hardest on the smallest. Across India, children in slums, on railway platforms and in anath ashrams spend freezing nights in thin clothes, often on bare floors. Every cold wave brings fever, pneumonia and hypothermia, and every winter some of these children do not see the spring.",
+      "Mission Garmahat – Children is SikhAid’s winter seva for them. Our volunteers reach orphanages, night shelters, slums and the places where children fall ill or die in the cold, and wrap each child in a heavy blanket with warm clothes for the weeks ahead.",
+      "₹800 keeps one child warm through the winter, and ₹6,000 keeps ten. A blanket given in December is used every night until spring. Your gift is the difference between a night of shivering and a night of sleep. This winter, be their Garmahat."
+    ],
+    "updatedAt": "2026-12-05T17:45:37.111Z"
   },
   {
     "publishStatus": "published",
