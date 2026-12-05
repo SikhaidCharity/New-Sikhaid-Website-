@@ -9,50 +9,37 @@
   {
     "id": "harbhajan",
     "name": "Harbhajan Singh",
-    "image": "/personalities/harbhajan-singh.webp",
-    "active": true
+    "image": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795338748467-60d8232e.jpg?alt=media&token=386f64dc-de88-49d2-8ad0-f7fed856dd15",
+    "active": true,
+    "updatedAt": "2026-11-22T09:12:53.018Z"
   },
   {
     "id": "banita",
     "name": "Banita Sandhu",
-    "image": "/personalities/banita-sandhu.webp",
-    "active": true
+    "image": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795338816700-25b21ba7.jpg?alt=media&token=f731b8bd-b702-4636-824c-500d11ea8279",
+    "active": true,
+    "updatedAt": "2026-11-22T09:14:21.530Z"
   },
   {
     "id": "jaspreet",
     "name": "Jaspreet Singh",
-    "image": "/personalities/jaspreet-singh.webp",
-    "active": true
+    "image": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795338906806-ecb00895.jpg?alt=media&token=0cdd0cd7-4b3e-4708-b189-40ac6e27834c",
+    "active": true,
+    "updatedAt": "2026-11-22T09:15:13.189Z"
   },
   {
     "id": "rohanpreet",
     "name": "Rohanpreet Singh",
-    "image": "/personalities/rohanpreet-singh.webp",
-    "active": true
+    "image": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795338958107-ffab1dd7.jpg?alt=media&token=faffb923-e0c6-4416-8f26-9615681a7d25",
+    "active": true,
+    "updatedAt": "2026-11-22T09:16:03.104Z"
   },
   {
     "id": "prophc",
     "name": "The PropheC",
-    "image": "/personalities/prophc.webp",
-    "active": true
-  },
-  {
-    "id": "badshah-2",
-    "name": "Badshah",
-    "image": "/personalities/badshah.webp",
-    "active": true
-  },
-  {
-    "id": "harbhajan-2",
-    "name": "Harbhajan Singh",
-    "image": "/personalities/harbhajan-singh.webp",
-    "active": true
-  },
-  {
-    "id": "banita-2",
-    "name": "Banita Sandhu",
-    "image": "/personalities/banita-sandhu.webp",
-    "active": true
+    "image": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795339001013-bd295c19.jpg?alt=media&token=fb666b00-ebc5-4e3d-a782-cf0cc100ad1a",
+    "active": true,
+    "updatedAt": "2026-11-22T09:16:44.426Z"
   },
   {
     "name": "Gururandhawa",

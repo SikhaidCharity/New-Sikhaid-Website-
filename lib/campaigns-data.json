@@ -25,12 +25,76 @@
     "donors": 153,
     "days": null,
     "tone": "#4A4A6A",
-    "img": "https://i.ibb.co/zWNmNZhN/Blanket-Main.png",
-    "updatedAt": "2026-11-21T05:20:45.824Z",
     "previousSlugs": [
       "blanket-distribution"
     ],
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2F1795600623362-78c13e2f.webp?alt=media&token=81eb74dd-c4be-4f17-bbe1-a550c66661d0",
+    "updatedAt": "2026-11-25T09:57:07.462Z"
+  },
+  {
+    "publishStatus": "published",
+    "slug": "mission-garmahat-children",
+    "title": "Mission Garmahat – Children",
+    "short": "Garmahat Children",
+    "subtitle": "Warmth for children in need this winter",
+    "tagText": "Winter Seva for Children",
+    "type": "community",
+    "group": "Emergency",
+    "category": "Winter Relief",
+    "location": "Pan-India",
+    "status": "Ongoing",
+    "urgent": false,
+    "blurb": "Tonight a child will sleep on a cold floor in a slum, an anath ashram or a hospital ward with nothing but a thin sheet. Mission Garmahat – Children brings heavy blankets and warm clothes to poor and orphaned children across India, so that no child falls ill or is lost to the winter cold.",
+    "story": [
+      "Winter is hardest on the smallest. Across India, children in slums, on railway platforms and in anath ashrams spend freezing nights in thin clothes, often on bare floors. Every cold wave brings fever, pneumonia and hypothermia, and every winter some of these children do not see the spring.",
+      "Mission Garmahat – Children is SikhAid’s winter seva for them. Our volunteers reach orphanages, night shelters, slums and the places where children fall ill or die in the cold, and wrap each child in a heavy blanket with warm clothes for the weeks ahead.",
+      "₹800 keeps one child warm through the winter, and ₹5,000 keeps seven. A blanket given in December is used every night until spring. Your gift is the difference between a night of shivering and a night of sleep. This winter, be their Garmahat."
+    ],
+    "quote": "A child should never have to learn what a freezing night feels like. One warm blanket can keep a little one safe until spring.",
+    "quoteAuthor": "Mission Garmahat Seva Team",
+    "raised": 0,
+    "goal": 500000,
+    "donors": 0,
+    "days": null,
+    "tone": "#4A4A6A",
+    "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fire-1796492288198.webp?alt=media&token=c72b52b2-bad9-4e3e-a16f-4e2e4918b78a",
+    "cardLine": "Your support can keep a child warm this winter.",
+    "gallery": [
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fire-1796492288198.webp?alt=media&token=c72b52b2-bad9-4e3e-a16f-4e2e4918b78a",
+        "caption": "A child warming his hands over a small fire on a winter night",
+        "tag": "Winter Nights"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fog-1796492291499.webp?alt=media&token=c24aeaeb-0054-4f81-9b1d-ab6034cc6e9c",
+        "caption": "Children out on a cold, foggy winter morning",
+        "tag": "Cold Mornings"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-cap-1796492294132.webp?alt=media&token=945445be-f262-4af8-a015-0b0bf2218948",
+        "caption": "The youngest feel the cold the most",
+        "tag": "Little Ones"
+      }
+    ],
+    "storyOverride": {
+      "p1": "Winter is hardest on the smallest. Tonight, somewhere in India, a little boy is warming his hands over a fire of scraps because he has no sweater. A girl in an anath ashram is pulling a thin sheet over her younger brother and lying awake herself. In slums, on railway platforms and in hospital wards, children in thin clothes sleep on cold floors with the wind coming through the door. For them a cold wave is not just a cold night. It brings fever, pneumonia and hypothermia, and every winter it takes children that one warm blanket could have protected.",
+      "img1": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fire-1796492288198.webp?alt=media&token=c72b52b2-bad9-4e3e-a16f-4e2e4918b78a",
+      "img1Tag": "Winter Need",
+      "img1Caption": "A child warming his hands over a small fire on a winter night",
+      "p2": "Mission Garmahat – Children is SikhAid’s winter seva for these children. Our volunteers go to orphanages, night shelters, slums and villages, and to the places where children fall ill or die in the cold, and wrap each child in a heavy blanket with warm clothes for the weeks ahead. We look for the ones who are easiest to miss: the child with no parents to ask for help, the baby whose mother has only one shawl.",
+      "img2": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-fog-1796492291499.webp?alt=media&token=c24aeaeb-0054-4f81-9b1d-ab6034cc6e9c",
+      "img2Tag": "Cold Mornings",
+      "img2Caption": "Children out on a cold, foggy winter morning",
+      "p3": "Garmahat means warmth, and that is what your gift carries. ₹800 keeps one child warm all winter; ₹5,000 keeps seven. A blanket handed over in December is used every night until spring. It means a child who sleeps instead of shivering, and wakes up well enough to play and go to school. This winter, let no child face the cold alone. Be their Garmahat.",
+      "img3": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fgarmahat-children-cap-1796492294132.webp?alt=media&token=945445be-f262-4af8-a015-0b0bf2218948",
+      "img3Tag": "Little Ones",
+      "img3Caption": "The youngest feel the cold the most"
+    },
+    "statsFrom": "2026-12-05T17:39:24.453Z",
+    "createdAt": "2026-12-05T17:39:24.453Z",
+    "updatedAt": "2026-12-05T17:39:24.453Z",
+    "stockPhotos": true
   },
   {
     "publishStatus": "published",
@@ -75,7 +139,59 @@
     "days": null,
     "tone": "#7A4E26",
     "img": "https://i.ibb.co/3yK1BL5V/Communal-Kitchen-Roti-Making-Tradition.webp",
-    "statsFrom": "2026-11-21T05:21:20.985Z"
+    "statsFrom": "2026-11-21T05:21:20.985Z",
+    "updates": [
+      {
+        "title": "Update - 05 Dec",
+        "date": "05 Dec",
+        "desc": "This Saturday our langar reached Banki, in rural Cuttack. Outside the government hospital, families who had come from far-off villages with a sick loved one, daily-wage workers and elders sat side by side for hot dal, rice and roti. For many, it was the first proper meal of a long, worried day. No one was asked who they were. Everyone was served with love.",
+        "img": "",
+        "verified": "Langar Served · Banki, Cuttack"
+      },
+      {
+        "title": "Update - 28 Nov",
+        "date": "28 Nov",
+        "desc": "Two langars on one Saturday. At SCB Medical College, Cuttack, our sevadars again served hot meals to patients’ families who had spent everything on treatment, and to local people who needed a meal. The same day in Punjab, langar was served outside Guru Nanak Dev Hospital, Amritsar. Two states, one pangat, the same warm plate for everyone.",
+        "img": "",
+        "verified": "Langar Served · Cuttack & Amritsar"
+      },
+      {
+        "title": "Update - 21 Nov",
+        "date": "21 Nov",
+        "desc": "Families come to SCB Medical College, Cuttack from across Odisha with a loved one to treat, and often nothing left for food. On Saturday we served hot langar right outside the hospital: to attendants who had waited for days beside a bed, and to local people who needed a meal. No one sitting beside a hospital bed should also have to sit hungry.",
+        "img": "",
+        "verified": "Langar Served · SCB Cuttack"
+      },
+      {
+        "title": "Update - 18 Oct",
+        "date": "18 Oct",
+        "desc": "Daily Guru Ka Langar operations served over 3,200 warm, protein-packed nutritious meals to daily-wage workers, homeless families, and hospital attendees with dignity.",
+        "img": "https://i.ibb.co/3yK1BL5V/Communal-Kitchen-Roti-Making-Tradition.webp",
+        "verified": "Daily Seva Verified"
+      },
+      {
+        "title": "Update - 12 Oct",
+        "date": "12 Oct",
+        "desc": "Procurement milestone completed: 800 comprehensive monthly dry ration hampers containing grains, lentils, oil, and spices were packaged and distributed.",
+        "img": "/gallery/gallery-164-ration-kits.webp",
+        "verified": "Procurement Verified"
+      },
+      {
+        "title": "Update - 05 Oct",
+        "date": "05 Oct",
+        "desc": "Specialized night food and warm blanket drive conducted across urban transit shelters, reaching 350 vulnerable seniors and children sleeping under open skies.",
+        "img": "/campaigns-bg/mission-blanket.webp",
+        "verified": "Night Outreach Verified"
+      },
+      {
+        "title": "Update - 28 Sep",
+        "date": "28 Sep",
+        "desc": "Mobile Seva Van expanded distribution routes to cover three additional remote informal settlements, establishing scheduled weekly grocery drops.",
+        "img": "/gallery/gallery-148-food-distribution.webp",
+        "verified": "Route Expansion Verified"
+      }
+    ],
+    "updatedAt": "2026-12-05T17:39:24.453Z"
   },
   {
     "publishStatus": "published",

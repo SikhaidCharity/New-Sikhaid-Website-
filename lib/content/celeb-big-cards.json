@@ -34,23 +34,5 @@
     "name": "The PropheC",
     "image": "/personalities/prophc.webp",
     "active": true
-  },
-  {
-    "id": "badshah-2",
-    "name": "Badshah",
-    "image": "/personalities/badshah.webp",
-    "active": true
-  },
-  {
-    "id": "harbhajan-2",
-    "name": "Harbhajan Singh",
-    "image": "/personalities/harbhajan-singh.webp",
-    "active": true
-  },
-  {
-    "id": "banita-2",
-    "name": "Banita Sandhu",
-    "image": "/personalities/banita-sandhu.webp",
-    "active": true
   }
 ]

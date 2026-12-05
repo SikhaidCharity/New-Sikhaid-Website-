@@ -350,6 +350,8 @@ export function CampaignDetail({ initialSlug, money = fmt, toolbar = null, inter
 
   // Updates state (initially only first update is visible; "more updates" reveals 1 more at a time)
   const updates = getCampaignUpdates(campaign);
+  // Pictures not from our own drives (stockPhotos in the admin record): the page doesn't call them field photos.
+  const stockPhotos = campaign.stockPhotos === true;
   const [visibleUpdatesCount, setVisibleUpdatesCount] = useState(1);
 
   // Story blocks (p1: 200-300w, img1, p2: 200-300w, img2, p3: 100-200w, img3, quote)
@@ -467,7 +469,7 @@ export function CampaignDetail({ initialSlug, money = fmt, toolbar = null, inter
               <div className="cd-section-header">
                 <span className="cd-section-eyebrow">
                   <span className="dot pulse" style={{ background: '#EF4444', width: '8px', height: '8px' }}></span>
-                  {campaign.urgent ? 'Critical Ground Reality' : 'Verified Field Seva'}
+                  {campaign.urgent ? 'Critical Ground Reality' : stockPhotos ? 'Winter Seva' : 'Verified Field Seva'}
                 </span>
                 <h2 className="cd-h2">Why This Campaign Matters</h2>
                 <p className="cd-section-sub">
@@ -529,15 +531,17 @@ export function CampaignDetail({ initialSlug, money = fmt, toolbar = null, inter
               <div className="cd-gallery-head">
                 <div className="cd-gallery-title-box">
                   <span className="cd-section-eyebrow">
-                    📸 Verified Field Documentation
+                    {stockPhotos ? '📸 Why it matters' : '📸 Verified Field Documentation'}
                   </span>
-                  <h2 className="cd-gallery-heading">On-Ground Seva Gallery</h2>
+                  <h2 className="cd-gallery-heading">{stockPhotos ? 'Children in the Winter Cold' : 'On-Ground Seva Gallery'}</h2>
                   <p className="cd-gallery-subtitle">
-                    Authentic photographic records from our active relief corridors and volunteer missions.
+                    {stockPhotos
+                      ? 'Representative photos of children facing the winter. Photos from our own drives will be added here.'
+                      : 'Authentic photographic records from our active relief corridors and volunteer missions.'}
                   </p>
                 </div>
                 <div className="cd-gallery-controls cd-gallery-controls-desktop">
-                  <span className="cd-gallery-count">{galleryPhotos.length} Field Photos</span>
+                  <span className="cd-gallery-count">{galleryPhotos.length} {stockPhotos ? 'Photos' : 'Field Photos'}</span>
                   <div className="cd-gallery-arrows">
                     <button
                       type="button"
