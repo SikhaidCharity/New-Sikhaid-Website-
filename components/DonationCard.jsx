@@ -11,6 +11,7 @@ import { useRates } from '@/lib/fx-client';
 import { giftTiersFor } from '@/lib/gift-tiers';
 import trust80g from '@/lib/content/trust-80g.json';
 import { EXTRA_MAX_QTY, EXTRA_UNIT_PRICE, extraOfferFor } from '@/lib/extra-offers';
+import { setPassword as setDonorPassword, signInAfterDonation } from '@/lib/donor-api';
 
 const AMOUNTS = [500, 1500, 2500, 5000];
 const SUGGESTED_AMOUNT = 2500;
@@ -31,7 +32,7 @@ const PAN_PATTERN = /^[A-Z]{5}[0-9]{4}[A-Z]$/;
 const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
 const UTM_STORAGE_KEY = 'sa-utm';
 // Params that describe the open card, removed from the URL when it closes.
-const CARD_PARAMS = ['donate', 'amount', 'amt', 'monthly'];
+const CARD_PARAMS = ['donate', 'amount', 'amt', 'monthly', 'student'];
 
 const GENERAL_FUND = { slug: 'general', title: 'Where it’s needed most' };
 
@@ -122,7 +123,7 @@ function newDownloadToken() {
   return Array.from(bytes, (b) => b.toString(16).padStart(2, '0')).join('');
 }
 
-function DonationCard({ campaign, initialAmount, initialMonthly, onClose, currency, onCurrency }) {
+function DonationCard({ campaign, initialAmount, initialMonthly, initialPlan, student, onClose, currency, onCurrency }) {
   const router = useRouter();
   // On the international page everything is in the donor's own currency (USD, EUR, GBP, CAD, AUD, AED).
   const intl = currency ? currencyOf(currency) : null;
@@ -140,8 +141,15 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
   // SikhAid Siksha: fixed choices only, picked by key (two of them are the same amount).
   const fixed = Boolean(gifts?.fixed);
   const tierKey = (t) => t.key || String(t.amount);
-  const startTier = fixed ? gifts.tiers.find((t) => tierKey(t) === gifts.suggested) || gifts.tiers[0] : null;
-  const startAmount = fixed ? startTier.amount : initialAmount >= minAmount ? initialAmount : suggestedAmount;
+  // A typed amount (plan "custom", or just ?amount=) starts with no tab chosen.
+  const customStart = fixed && (initialPlan === 'custom' || (!initialPlan && initialAmount > 0)) && initialAmount >= minAmount;
+  const startTier = fixed && !customStart
+    ? gifts.tiers.find((t) => tierKey(t) === initialPlan) || gifts.tiers.find((t) => tierKey(t) === gifts.suggested) || gifts.tiers[0]
+    : null;
+  // Adopt a Child (SikhAid Siksha): until a student is picked, step 1 is the amount only and its button
+  // opens the campaign's list of students. With no students listed, the card works as usual.
+  const adoptFirst = Boolean(gifts?.adopt && !student && (campaign.students || []).some((s) => s.name && !s.adopted));
+  const startAmount = startTier ? startTier.amount : initialAmount >= minAmount ? initialAmount : suggestedAmount;
 
   const [step, setStep] = useState('details');
   const [amountText, setAmountText] = useState(String(startAmount));
@@ -150,6 +158,10 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
   const [tipPercent, setTipPercent] = useState(DEFAULT_TIP);
   const [donor, setDonor] = useState({ name: '', email: '', phone: '', pan: '', dial: intl ? DIAL_CODES[intl.code] : '+91' });
   const [createAccount, setCreateAccount] = useState(true);
+  // Adopt a Child: the donor sets their account password here, so they can sign in later
+  // (email + password, or phone + WhatsApp code) and follow their child's updates.
+  const askPassword = Boolean(gifts?.adopt && student);
+  const [accountPassword, setAccountPassword] = useState('');
   const [whatsappUpdates, setWhatsappUpdates] = useState(true);
   const [method, setMethod] = useState(intl ? 'card' : 'upi');
   const [errors, setErrors] = useState({});
@@ -212,6 +224,7 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
       found.phone = intl ? 'Please enter your mobile number (digits only, without the country code).' : 'Please enter your 10-digit mobile number.';
     }
     if (intl && !/^\+[0-9]{1,4}$/.test(donor.dial)) found.phone = 'Please check the country code (e.g. +44).';
+    if (askPassword && createAccount && accountPassword.length < 8) found.password = 'Please choose a password of at least 8 characters.';
     if (panRequired && !pan) {
       found.pan = `PAN is mandatory for donations of ${fmt(PAN_REQUIRED_FROM)} or more.`;
     } else if (pan && !PAN_PATTERN.test(pan)) {
@@ -220,10 +233,27 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
     return found;
   };
 
+  // Adopt a Child, step 1 is the amount only. The donor then picks a student on the campaign's adopt page,
+  // which opens this card again (with the student) for their details and payment.
+  const handleAdopt = () => {
+    if (amount < minAmount) {
+      setErrors({ amount: `Minimum amount ${money(minAmount)}` });
+      document.getElementById('dc-amount')?.focus();
+      return;
+    }
+    const params = new URLSearchParams({
+      plan: pickedTier || 'custom',
+      ...(!pickedTier && { amount: String(amount) }),
+      ...readStoredUtm(),
+    });
+    router.push(`/campaigns/${campaign.slug}/adopt?${params.toString()}`);
+  };
+
+
   const handleContinue = () => {
     const found = validate();
     setErrors(found);
-    const firstInvalid = ['amount', 'name', 'email', 'phone', 'pan'].find((field) => found[field]);
+    const firstInvalid = ['amount', 'name', 'email', 'phone', 'pan', 'password'].find((field) => found[field]);
     if (firstInvalid) {
       document.getElementById(`dc-${firstInvalid}`)?.focus();
       return;
@@ -300,8 +330,10 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
       causeSlug: campaign.slug,
       isMonthly: recurring,
       // SikhAid Siksha: which choice (one-month / monthly / yearly) and what SikhAid adds.
-      // A typed amount has no plan (one-time); SikhAid matches it all the same.
-      ...(fixed && { ...(chosenTier && { plan: chosenTier.plan }), sikhaidMatch: matchAmount }),
+      // SikhAid Siksha: which choice, the student being adopted, and what SikhAid adds (if shown).
+      ...(fixed && chosenTier && { plan: chosenTier.plan }),
+      ...(matchAmount > 0 && { sikhaidMatch: matchAmount }),
+      ...(student && { student: { id: student.id, name: student.name } }),
       paymentMethod: method,
       donor: donorRecord,
       optAccount: createAccount,
@@ -351,6 +383,16 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
       window.dataLayer?.push({ event: 'purchase', donation_value: inINR(payTotal), value: inINR(payTotal), currency: 'INR', transaction_id: paid.paymentId, event_id: paid.paymentId });
     } catch (e) {}
 
+    // Adopt a Child: open the donor's account now with the password they chose (the thank-you page
+    // then shows them signed in). If this fails, the thank-you page still offers to set a password.
+    if (askPassword && createAccount && accountPassword.length >= 8) {
+      try {
+        const account = await signInAfterDonation(paid.receiptNo, downloadToken);
+        // An account that already has a password keeps it (they sign in with the one they made before).
+        if (!account?.hasPassword) await setDonorPassword(accountPassword);
+      } catch (e) {}
+    }
+
     const query = new URLSearchParams({ receipt: paid.receiptNo, amt: String(amount), camp: campaign.title, ...(intl && { currency: intl.code }), ...utm });
     router.push(`/donate/thank-you?${query.toString()}`);
   };
@@ -384,6 +426,19 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
           {step === 'details' ? (
             <>
               <TrustStrip intl={intl} />
+              {student && (
+                <div className="dc-student">
+                  {student.img && <img src={student.img} alt="" />}
+                  <div>
+                    <small>You are adopting</small>
+                    <b>{student.name}</b>
+                    <span>{[student.grade, student.location].filter(Boolean).join(' · ')}</span>
+                    <span className="dc-student-amt">{money(amount)}{suffix}{chosenTier ? ` · ${chosenTier.title}` : ''}</span>
+                  </div>
+                </div>
+              )}
+              {/* Adopt a Child: the amount was chosen before the child, so it shows in the panel above. */}
+              {!askPassword && (
               <section>
                 <div className="dc-amount-head">
                   <h3 className="dc-h">Choose an Amount</h3>
@@ -489,6 +544,7 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                   <p className="dc-min-note">Minimum amount {money(minAmount)}</p>
                 ) : null}
               </section>
+              )}
 
               <div className="dc-tip-row">
                 <div className="dc-tip-left">
@@ -534,6 +590,7 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                 </div>
               </div>
 
+              {!adoptFirst && (
               <section className="dc-details">
                 <h3 className="dc-h">Donor Details</h3>
                 <label className="dc-field" htmlFor="dc-name">
@@ -627,8 +684,32 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                     checked={createAccount}
                     onChange={(e) => setCreateAccount(e.target.checked)}
                   />
-                  Create my free account to track donations and download receipts
+                  {askPassword
+                    ? 'Create my account to get updates about my child and download receipts'
+                    : 'Create my free account to track donations and download receipts'}
                 </label>
+                {askPassword && createAccount && (
+                  <label className="dc-field" htmlFor="dc-password">
+                    Create a password *
+                    <input
+                      id="dc-password"
+                      type="password"
+                      autoComplete="new-password"
+                      placeholder="At least 8 characters"
+                      aria-invalid={Boolean(errors.password)}
+                      value={accountPassword}
+                      onChange={(e) => {
+                        setAccountPassword(e.target.value);
+                        setErrors((current) => ({ ...current, password: undefined }));
+                      }}
+                    />
+                    {errors.password ? (
+                      <span className="dc-error">{errors.password}</span>
+                    ) : (
+                      <small className="dc-hint">Your login ID is your email. You can also sign in with your phone number and a WhatsApp code.</small>
+                    )}
+                  </label>
+                )}
                 <label className="dc-check">
                   <input
                     type="checkbox"
@@ -638,12 +719,23 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                   Send me campaign updates on WhatsApp
                 </label>
               </section>
+              )}
             </>
           ) : (
             <section className="dc-payment">
               <button type="button" className="dc-back" onClick={() => setStep('details')}>
                 ← Back to details
               </button>
+              {student && (
+                <div className="dc-student">
+                  {student.img && <img src={student.img} alt="" />}
+                  <div>
+                    <small>You are adopting</small>
+                    <b>{student.name}</b>
+                    <span>{[student.grade, student.school].filter(Boolean).join(' · ')}</span>
+                  </div>
+                </div>
+              )}
               {recurring ? (
                 <>
                   <h3 className="dc-h">Monthly Giving</h3>
@@ -725,10 +817,10 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
           <button
             type="button"
             className="dc-cta"
-            onClick={step === 'details' ? handleContinue : handlePay}
+            onClick={step === 'details' ? (adoptFirst ? handleAdopt : handleContinue) : handlePay}
             disabled={paying}
           >
-            {step === 'details' ? 'Continue to Payment' : paying ? 'Opening secure payment…' : isMonthly ? 'Set up monthly giving' : recurring ? 'Start Monthly Giving' : 'Pay Securely'}
+            {step === 'details' ? (adoptFirst ? 'Adopt Your Child Now' : 'Continue to Payment') : paying ? 'Opening secure payment…' : isMonthly ? 'Set up monthly giving' : recurring ? 'Start Monthly Giving' : 'Pay Securely'}
             <span className="dc-cta-total">{money(step === 'payment' ? payTotal : total)}{suffix}</span>
           </button>
           <p className="dc-protect">
@@ -882,7 +974,9 @@ function DonationCardHost() {
 
   const closeCard = () => {
     const params = new URLSearchParams(window.location.search);
-    CARD_PARAMS.forEach((key) => params.delete(key));
+    // On an Adopt a Child page the chosen amount stays in the address (the page shows it).
+    const adoptPage = /\/adopt\/?$/.test(window.location.pathname);
+    CARD_PARAMS.filter((key) => !adoptPage || key === 'donate' || key === 'student').forEach((key) => params.delete(key));
     const query = params.toString();
     window.history.replaceState(null, '', query ? `${window.location.pathname}?${query}` : window.location.pathname);
   };
@@ -891,10 +985,12 @@ function DonationCardHost() {
 
   return (
     <DonationCard
-      key={campaign.slug}
+      key={`${campaign.slug}-${searchParams.get('student') || ''}`}
       campaign={campaign}
       initialAmount={parseInt(searchParams.get('amount') || searchParams.get('amt'), 10) || 0}
       initialMonthly={searchParams.get('monthly') === '1'}
+      initialPlan={searchParams.get('plan') || ''}
+      student={(campaign.students || []).find((s) => s.id && s.id === searchParams.get('student') && !s.adopted) || null}
       onClose={closeCard}
       currency={currency}
       onCurrency={(code) => {

@@ -49,7 +49,7 @@ export default function CampaignCard({ campaign }) {
             Know more
           </Link>
           <Link className="btn btn-give" href={`/donate/${campaign.slug}`} style={donateButtonStyle(campaign.donateColor, { fontWeight: 700 }, campaign.donateStyle)}>
-            Donate
+            {/^adopt/i.test(campaign.ctaText || '') ? campaign.ctaText : 'Donate'}
           </Link>
         </div>
       </div>

@@ -70,7 +70,7 @@ export default function AdBackHold({ slug }) {
         <div className="abh-body">
           <h2 id="abh-title">Before you go</h2>
           <p>{line || `Your support for ${campaign.title} can change a life today.`}</p>
-          <button type="button" className="btn btn-give abh-give" onClick={donate}>Donate Now</button>
+          <button type="button" className="btn btn-give abh-give" onClick={donate}>{campaign?.ctaText || 'Donate Now'}</button>
           <button type="button" className="abh-leave" onClick={() => window.history.back()}>Leave page</button>
         </div>
       </div>

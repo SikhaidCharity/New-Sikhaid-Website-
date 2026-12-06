@@ -98,7 +98,230 @@
     },
     "statsFrom": "2026-12-06T03:41:15.180Z",
     "createdAt": "2026-12-06T03:41:15.180Z",
-    "updatedAt": "2026-12-06T03:41:15.180Z"
+    "ctaText": "Adopt Now",
+    "students": [
+      {
+        "id": "st-01",
+        "name": "Simran Kaur",
+        "age": "12",
+        "grade": "Class 7",
+        "school": "",
+        "location": "Amritsar, Punjab",
+        "about": "Wants to become a doctor and is always first to answer in class.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-00-1796530967795.webp?alt=media&token=208646d2-962a-48be-951c-240810591277",
+        "adopted": false
+      },
+      {
+        "id": "st-02",
+        "name": "Aarav Nayak",
+        "age": "7",
+        "grade": "Class 2",
+        "school": "",
+        "location": "Cuttack, Odisha",
+        "about": "Started school this year and already reads his whole storybook aloud.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-01-1796530970964.webp?alt=media&token=fc3f802c-9603-4996-b665-cdbea1e2afe6",
+        "adopted": false
+      },
+      {
+        "id": "st-03",
+        "name": "Rohit Kumar",
+        "age": "10",
+        "grade": "Class 5",
+        "school": "",
+        "location": "Patna, Bihar",
+        "about": "Helps his father at the tea stall after school, then does his homework by lamp light.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-02-1796530972548.webp?alt=media&token=d27b65af-bf62-418e-bbf2-e849f905b526",
+        "adopted": false
+      },
+      {
+        "id": "st-04",
+        "name": "Sahil",
+        "age": "6",
+        "grade": "Class 1",
+        "school": "",
+        "location": "Banki, Odisha",
+        "about": "Loves drawing and counting. His mother works as a daily wage labourer.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-03-1796530974024.webp?alt=media&token=1a710cab-ac21-4616-a711-50946bdb82eb",
+        "adopted": false
+      },
+      {
+        "id": "st-05",
+        "name": "Gurpreet Singh",
+        "age": "8",
+        "grade": "Class 3",
+        "school": "",
+        "location": "Ludhiana, Punjab",
+        "about": "Dreams of playing for India and never misses a school day.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-04-1796530976079.webp?alt=media&token=a9e46361-1b4d-420c-beed-944f55264e86",
+        "adopted": false
+      },
+      {
+        "id": "st-06",
+        "name": "Puja Behera",
+        "age": "6",
+        "grade": "Class 1",
+        "school": "",
+        "location": "Bhubaneswar, Odisha",
+        "about": "The first girl in her family to go to school.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-05-1796530978304.webp?alt=media&token=93ee9474-9fed-49a2-8cce-0093aea8679a",
+        "adopted": false
+      },
+      {
+        "id": "st-07",
+        "name": "Manish Yadav",
+        "age": "9",
+        "grade": "Class 4",
+        "school": "",
+        "location": "Varanasi, Uttar Pradesh",
+        "about": "Good at maths and wants to become an engineer.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-06-1796530980614.webp?alt=media&token=d5258b0e-5cbe-47cd-8aa1-7b1b1ea7fcde",
+        "adopted": false
+      },
+      {
+        "id": "st-08",
+        "name": "Arjun Das",
+        "age": "9",
+        "grade": "Class 4",
+        "school": "",
+        "location": "Kolkata, West Bengal",
+        "about": "Lives with his grandmother, who cannot afford his fees this year.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-07-1796530982561.webp?alt=media&token=fdb054b8-9984-4e24-8c76-e6e4bd645ea7",
+        "adopted": false
+      },
+      {
+        "id": "st-09",
+        "name": "Vikram",
+        "age": "10",
+        "grade": "Class 5",
+        "school": "",
+        "location": "Jaipur, Rajasthan",
+        "about": "Walks three kilometres to school every morning.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-08-1796530984825.webp?alt=media&token=3d7846d3-e276-43ec-87fa-de31150ca0be",
+        "adopted": false
+      },
+      {
+        "id": "st-10",
+        "name": "Harleen Kaur",
+        "age": "13",
+        "grade": "Class 8",
+        "school": "",
+        "location": "Jalandhar, Punjab",
+        "about": "Top of her class in science and wants to be a teacher.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-09-1796530986961.webp?alt=media&token=261e74d3-4b9e-4eeb-ae3a-863ffd15459c",
+        "adopted": false
+      },
+      {
+        "id": "st-11",
+        "name": "Anaya",
+        "age": "5",
+        "grade": "UKG",
+        "school": "",
+        "location": "Delhi",
+        "about": "Just started school and loves her new uniform.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-10-1796530989020.webp?alt=media&token=12788372-3c90-4152-add2-1093608fb2f5",
+        "adopted": false
+      },
+      {
+        "id": "st-12",
+        "name": "Lakshmi Sahoo",
+        "age": "6",
+        "grade": "Class 1",
+        "school": "",
+        "location": "Puri, Odisha",
+        "about": "Her father is a fisherman. She wants to learn English.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-11-1796530990897.webp?alt=media&token=6fc1af2c-41be-4114-a0f1-387c2b1d54ed",
+        "adopted": false
+      },
+      {
+        "id": "st-13",
+        "name": "Noor",
+        "age": "7",
+        "grade": "Class 2",
+        "school": "",
+        "location": "Amritsar, Punjab",
+        "about": "Sings shabads at the gurdwara and loves her reading class.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-12-1796530993677.webp?alt=media&token=1970abbe-c695-4330-9eae-63d10d500892",
+        "adopted": false
+      },
+      {
+        "id": "st-14",
+        "name": "Komal",
+        "age": "5",
+        "grade": "UKG",
+        "school": "",
+        "location": "Cuttack, Odisha",
+        "about": "Her mother sells vegetables so Komal can go to school.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-13-1796530995435.webp?alt=media&token=a25a5467-8add-41a3-b60d-04afa603659d",
+        "adopted": false
+      },
+      {
+        "id": "st-15",
+        "name": "Priya Mahato",
+        "age": "10",
+        "grade": "Class 5",
+        "school": "",
+        "location": "Ranchi, Jharkhand",
+        "about": "Wants to become a police officer to keep her village safe.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-14-1796530997097.webp?alt=media&token=647a5426-bd82-47cb-a8a5-0ae2298c4e6f",
+        "adopted": false
+      },
+      {
+        "id": "st-16",
+        "name": "Sunita Majhi",
+        "age": "12",
+        "grade": "Class 7",
+        "school": "",
+        "location": "Kandhamal, Odisha",
+        "about": "Studies hard so she can be the first in her family to finish school.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-15-1796530999559.webp?alt=media&token=972566e8-ad9f-47da-bfdb-202b3ea9ed0f",
+        "adopted": false
+      },
+      {
+        "id": "st-17",
+        "name": "Ravi Pradhan",
+        "age": "11",
+        "grade": "Class 6",
+        "school": "",
+        "location": "Sambalpur, Odisha",
+        "about": "Loves science and builds small models from scrap.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-16-1796531001751.webp?alt=media&token=9b141157-46ad-45c2-8d80-3e207575b7a4",
+        "adopted": false
+      },
+      {
+        "id": "st-18",
+        "name": "Karan Preet Singh",
+        "age": "8",
+        "grade": "Class 3",
+        "school": "",
+        "location": "Patiala, Punjab",
+        "about": "Wants to become a pilot one day.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-17-1796531003956.webp?alt=media&token=60f6a8e7-23c4-462c-b7ce-f8daa2203982",
+        "adopted": false
+      },
+      {
+        "id": "st-19",
+        "name": "Ishita",
+        "age": "7",
+        "grade": "Class 2",
+        "school": "",
+        "location": "Lucknow, Uttar Pradesh",
+        "about": "Always smiling and loves her art class.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-18-1796531006003.webp?alt=media&token=3c189e81-a3ac-40c2-b2f1-f5e60131eb29",
+        "adopted": false
+      },
+      {
+        "id": "st-20",
+        "name": "Rani Kumari",
+        "age": "11",
+        "grade": "Class 6",
+        "school": "",
+        "location": "Gaya, Bihar",
+        "about": "Collects water for her family before school, and still tops her class.",
+        "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsiksha-student-19-1796531008492.webp?alt=media&token=a73664ee-4e84-422e-85d0-8b88f48cf832",
+        "adopted": false
+      }
+    ],
+    "updatedAt": "2026-12-06T04:23:48.135Z"
   },
   {
     "publishStatus": "published",
