@@ -78,7 +78,7 @@ export default function AdoptStudents({ slug }) {
             </p>
             <ol className="ad-steps" aria-label="How it works">
               <li><b>1</b>Choose your support</li>
-              <li><b>2</b>Pick a child</li>
+              <li><b>2</b>Adopt a child</li>
               <li><b>3</b>Pay securely</li>
             </ol>
           </div>
