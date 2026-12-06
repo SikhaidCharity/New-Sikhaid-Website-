@@ -300,7 +300,8 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
       causeSlug: campaign.slug,
       isMonthly: recurring,
       // SikhAid Siksha: which choice (one-month / monthly / yearly) and what SikhAid adds.
-      ...(fixed && chosenTier && { plan: chosenTier.plan, sikhaidMatch: matchAmount }),
+      // A typed amount has no plan (one-time); SikhAid matches it all the same.
+      ...(fixed && { ...(chosenTier && { plan: chosenTier.plan }), sikhaidMatch: matchAmount }),
       paymentMethod: method,
       donor: donorRecord,
       optAccount: createAccount,
@@ -464,7 +465,6 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                     <div className="dc-match-total"><small>Child gets</small><b>{money(amount + matchAmount)}</b></div>
                   </div>
                 )}
-                {!fixed && (
                 <div className={`dc-amount-input ${errors.amount ? 'has-error' : ''}`}>
                   <span aria-hidden="true">{intl ? intl.symbol.trim() : '₹'}</span>
                   <input
@@ -472,15 +472,16 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                     type="text"
                     inputMode="numeric"
                     aria-label={intl ? `Donation amount in ${intl.code}` : 'Donation amount in rupees'}
-                    placeholder="Enter amount"
-                    value={amountText}
+                    placeholder={fixed ? 'Or enter your own amount' : 'Enter amount'}
+                    value={fixed && pickedTier ? '' : amountText}
                     onChange={(e) => {
                       setAmountText(e.target.value.replace(/[^0-9]/g, ''));
+                      // SikhAid Siksha: a typed amount is a one-time gift of its own (no tab chosen).
+                      if (fixed) setPickedTier('');
                       setErrors((current) => ({ ...current, amount: undefined }));
                     }}
                   />
                 </div>
-                )}
                 {/* The minimum isn't shown up front, only as a small note once a lower amount is typed. */}
                 {errors.amount ? (
                   <p className="dc-error">{errors.amount}</p>
