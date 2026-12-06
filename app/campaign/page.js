@@ -490,7 +490,7 @@ export function CampaignDetail({ initialSlug, money = fmt, toolbar = null, inter
               <div className="cd-section-header">
                 <span className="cd-section-eyebrow">
                   <span className="dot pulse" style={{ background: '#EF4444', width: '8px', height: '8px' }}></span>
-                  {campaign.urgent ? 'Critical Ground Reality' : stockPhotos ? 'Winter Seva' : 'Verified Field Seva'}
+                  {campaign.urgent ? 'Critical Ground Reality' : campaign.storyEyebrow || (stockPhotos ? 'Winter Seva' : 'Verified Field Seva')}
                 </span>
                 <h2 className="cd-h2">{campaign.storyHeading || 'Why This Campaign Matters'}</h2>
                 <p className="cd-section-sub">
@@ -554,11 +554,11 @@ export function CampaignDetail({ initialSlug, money = fmt, toolbar = null, inter
                   <span className="cd-section-eyebrow">
                     {stockPhotos ? '📸 Why it matters' : '📸 Verified Field Documentation'}
                   </span>
-                  <h2 className="cd-gallery-heading">{stockPhotos ? 'Children in the Winter Cold' : 'On-Ground Seva Gallery'}</h2>
+                  <h2 className="cd-gallery-heading">{campaign.galleryHeading || (stockPhotos ? 'Children in the Winter Cold' : 'On-Ground Seva Gallery')}</h2>
                   <p className="cd-gallery-subtitle">
-                    {stockPhotos
+                    {campaign.gallerySub || (stockPhotos
                       ? 'Representative photos of children facing the winter. Photos from our own drives will be added here.'
-                      : 'Authentic photographic records from our active relief corridors and volunteer missions.'}
+                      : 'Authentic photographic records from our active relief corridors and volunteer missions.')}
                   </p>
                 </div>
                 <div className="cd-gallery-controls cd-gallery-controls-desktop">

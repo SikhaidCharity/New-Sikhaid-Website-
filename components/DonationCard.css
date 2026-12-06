@@ -668,6 +668,36 @@
   margin-top: 1px;
   color: var(--dc-accent);
 }
+/* SikhAid Siksha: three fixed choices in one row, and the "SikhAid adds the same" sum below them. */
+.dc-tiers-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.dc-tiers-3 .dc-amount.dc-tier { min-width: 0; padding: 12px 4px; }
+.dc-tier-per { display: block; font-size: 12px; font-weight: 600; line-height: 1.1; }
+.dc-match small { white-space: nowrap; }
+.dc-match {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 4px;
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  border: 1.5px dashed var(--dc-accent);
+  border-radius: 12px;
+  text-align: center;
+}
+.dc-match > div { display: flex; flex-direction: column; gap: 2px; }
+.dc-match small { color: var(--dc-muted); font-size: 12px; font-weight: 600; }
+.dc-match b { color: var(--dc-text); font-size: 16px; font-variant-numeric: tabular-nums; }
+.dc-match > span { color: var(--dc-muted); font-size: 18px; font-weight: 700; }
+.dc-match-total b { color: var(--dc-accent); font-size: 18px; }
+.dc-summary-match dt, .dc-summary-match dd { color: var(--dc-accent); }
+@media (max-width: 600px) {
+  .dc-tiers-3 { column-gap: 8px; }
+  .dc-tiers-3 .dc-tier-amt { font-size: 15px; }
+  .dc-match { padding: 10px 6px; }
+  .dc-match small { font-size: 11px; }
+  .dc-match b { font-size: 14px; }
+  .dc-match-total b { font-size: 15px; }
+}
 @media (max-width: 600px) {
   .dc-tiers { column-gap: 10px; }
   .dc-amount.dc-tier { min-height: 68px; }

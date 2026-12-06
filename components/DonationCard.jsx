@@ -2,7 +2,7 @@
 
 import { Suspense, useEffect, useState } from 'react';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { PaymentCancelled, payDonation } from '@/lib/pay';
+import { PaymentCancelled, payDonation, payMonthly } from '@/lib/pay';
 import { LIVE_SLUG, bySlug, fmt } from '@/lib/data';
 import './DonationCard.css';
 import { donateCardStyle } from '@/lib/donate-color';
@@ -137,11 +137,16 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
   const suggestedAmount = intl ? intl.suggested : gifts ? gifts.suggested : (custom && campaign.suggestedAmount) || SUGGESTED_AMOUNT;
   const savedMin = Number(campaign.minAmount) || 0;
   const minAmount = intl ? intl.min : savedMin && savedMin !== OLD_MIN_AMOUNT ? savedMin : MIN_AMOUNT;
-  const startAmount = initialAmount >= minAmount ? initialAmount : suggestedAmount;
+  // SikhAid Siksha: fixed choices only, picked by key (two of them are the same amount).
+  const fixed = Boolean(gifts?.fixed);
+  const tierKey = (t) => t.key || String(t.amount);
+  const startTier = fixed ? gifts.tiers.find((t) => tierKey(t) === gifts.suggested) || gifts.tiers[0] : null;
+  const startAmount = fixed ? startTier.amount : initialAmount >= minAmount ? initialAmount : suggestedAmount;
 
   const [step, setStep] = useState('details');
   const [amountText, setAmountText] = useState(String(startAmount));
-  const [isMonthly, setIsMonthly] = useState(initialMonthly);
+  const [isMonthly, setIsMonthly] = useState(fixed ? false : initialMonthly);
+  const [pickedTier, setPickedTier] = useState(startTier ? tierKey(startTier) : '');
   const [tipPercent, setTipPercent] = useState(DEFAULT_TIP);
   const [donor, setDonor] = useState({ name: '', email: '', phone: '', pan: '', dial: intl ? DIAL_CODES[intl.code] : '+91' });
   const [createAccount, setCreateAccount] = useState(true);
@@ -158,6 +163,11 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
   const [payError, setPayError] = useState('');
 
   const amount = parseInt(amountText, 10) || 0;
+  const chosenTier = fixed ? gifts.tiers.find((t) => tierKey(t) === pickedTier) : gifts?.tiers.find((t) => t.amount === amount);
+  // What SikhAid adds on its side (Siksha), not charged to the donor.
+  const matchAmount = gifts?.match ? amount : 0;
+  // SikhAid Siksha's "Every month": a real monthly subscription (UPI AutoPay or card), charged today and then monthly.
+  const recurring = Boolean(chosenTier?.monthly);
   const tipFor = (percent) => Math.round((amount * percent) / 100);
   const tipAmount = tipFor(tipPercent);
   const total = amount + tipAmount;
@@ -166,7 +176,7 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
   const payTotal = total + extraAmount;
   // PAN is for Indian income tax only, so it isn't asked on the international page.
   const panRequired = !intl && total >= PAN_REQUIRED_FROM;
-  const suffix = isMonthly ? '/month' : '';
+  const suffix = isMonthly || chosenTier?.monthly ? '/month' : '';
 
   useEffect(() => {
     const previousOverflow = document.body.style.overflow;
@@ -288,7 +298,9 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
       }),
       cause: campaign.title,
       causeSlug: campaign.slug,
-      isMonthly: false,
+      isMonthly: recurring,
+      // SikhAid Siksha: which choice (one-month / monthly / yearly) and what SikhAid adds.
+      ...(fixed && chosenTier && { plan: chosenTier.plan, sikhaidMatch: matchAmount }),
       paymentMethod: method,
       donor: donorRecord,
       optAccount: createAccount,
@@ -300,7 +312,8 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
     setPayError('');
     let paid;
     try {
-      paid = await payDonation(donation, {
+      const pay = recurring ? payMonthly : payDonation;
+      paid = await pay(donation, {
         method,
         description: campaign.title,
         color: campaign.donateColor || undefined,
@@ -392,8 +405,24 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                   )}
                 </div>
                 {gifts && <p className="dc-gift-intro">{gifts.intro}</p>}
-                <div className={`dc-amounts${gifts ? ' dc-tiers' : ''}`}>
-                  {amounts.map((value) => {
+                <div className={`dc-amounts${gifts ? ' dc-tiers' : ''}${fixed ? ' dc-tiers-3' : ''}`}>
+                  {fixed ? gifts.tiers.map((tier) => (
+                    <button
+                      key={tierKey(tier)}
+                      type="button"
+                      className="dc-amount dc-tier"
+                      aria-pressed={pickedTier === tierKey(tier)}
+                      onClick={() => {
+                        setPickedTier(tierKey(tier));
+                        setAmountText(String(tier.amount));
+                        setErrors((current) => ({ ...current, amount: undefined }));
+                      }}
+                    >
+                      {tierKey(tier) === gifts.suggested && <span className="dc-suggested">Suggested ✨</span>}
+                      <span className="dc-tier-amt">{money(tier.amount)}{tier.monthly && <small className="dc-tier-per">/month</small>}</span>
+                      <span className="dc-tier-title">{tier.title}</span>
+                    </button>
+                  )) : amounts.map((value) => {
                     const tier = gifts?.tiers.find((t) => t.amount === value);
                     return (
                       <button
@@ -417,15 +446,25 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                     );
                   })}
                 </div>
-                {gifts?.tiers.some((t) => t.amount === amount) && (
+                {chosenTier && (
                   <p className="dc-gift-impact" aria-live="polite">
                     <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M19.5 12.6 12 20l-7.5-7.4A4.7 4.7 0 0 1 12 6.4a4.7 4.7 0 0 1 7.5 6.2Z" />
                       <path d="M12 6.4 9.6 9a1.6 1.6 0 0 0 2.3 2.3L13.5 10l2.4 2.4" />
                     </svg>
-                    {gifts.tiers.find((t) => t.amount === amount).line}
+                    {chosenTier.line}
                   </p>
                 )}
+                {matchAmount > 0 && (
+                  <div className="dc-match" aria-live="polite">
+                    <div><small>You give</small><b>{money(amount)}</b></div>
+                    <span aria-hidden="true">+</span>
+                    <div><small>SikhAid adds</small><b>{money(matchAmount)}</b></div>
+                    <span aria-hidden="true">=</span>
+                    <div className="dc-match-total"><small>Child gets</small><b>{money(amount + matchAmount)}</b></div>
+                  </div>
+                )}
+                {!fixed && (
                 <div className={`dc-amount-input ${errors.amount ? 'has-error' : ''}`}>
                   <span aria-hidden="true">{intl ? intl.symbol.trim() : '₹'}</span>
                   <input
@@ -441,6 +480,7 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                     }}
                   />
                 </div>
+                )}
                 {/* The minimum isn't shown up front, only as a small note once a lower amount is typed. */}
                 {errors.amount ? (
                   <p className="dc-error">{errors.amount}</p>
@@ -603,6 +643,17 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
               <button type="button" className="dc-back" onClick={() => setStep('details')}>
                 ← Back to details
               </button>
+              {recurring ? (
+                <>
+                  <h3 className="dc-h">Monthly Giving</h3>
+                  <p className="dc-note">
+                    In the next step you approve UPI AutoPay or your card for {money(total)} a month. The first month is
+                    paid today, then the same amount goes on the same date every month. You get a receipt each month,
+                    and you can stop any time from your UPI app or by contacting us.
+                  </p>
+                </>
+              ) : (
+              <>
               <h3 className="dc-h">Choose a Payment Method</h3>
               <div className="dc-methods" role="radiogroup" aria-label="Payment method">
                 {(intl ? INTERNATIONAL_METHODS : PAYMENT_METHODS).map(([id, name, hint]) => (
@@ -622,6 +673,8 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                   </button>
                 ))}
               </div>
+              </>
+              )}
               {isMonthly && (
                 <p className="dc-note">
                   Monthly giving of {money(total)} is set up on our secure monthly page with UPI AutoPay or a card
@@ -655,6 +708,12 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
                   <dd>{money(extraAmount)}</dd>
                 </div>
               )}
+              {matchAmount > 0 && (
+                <div className="dc-summary-match">
+                  <dt>SikhAid adds (not charged)</dt>
+                  <dd>{money(matchAmount)}{suffix}</dd>
+                </div>
+              )}
               <div className="dc-summary-total">
                 <dt>Total</dt>
                 <dd>{money(step === 'payment' ? payTotal : total)}{suffix}</dd>
@@ -668,7 +727,7 @@ function DonationCard({ campaign, initialAmount, initialMonthly, onClose, curren
             onClick={step === 'details' ? handleContinue : handlePay}
             disabled={paying}
           >
-            {step === 'details' ? 'Continue to Payment' : paying ? 'Opening secure payment…' : isMonthly ? 'Set up monthly giving' : 'Pay Securely'}
+            {step === 'details' ? 'Continue to Payment' : paying ? 'Opening secure payment…' : isMonthly ? 'Set up monthly giving' : recurring ? 'Start Monthly Giving' : 'Pay Securely'}
             <span className="dc-cta-total">{money(step === 'payment' ? payTotal : total)}{suffix}</span>
           </button>
           <p className="dc-protect">

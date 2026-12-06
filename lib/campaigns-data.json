@@ -34,6 +34,74 @@
   },
   {
     "publishStatus": "published",
+    "slug": "sikhaid-siksha",
+    "title": "SikhAid Siksha",
+    "short": "SikhAid Siksha",
+    "subtitle": "Pay a child’s tuition fees, and SikhAid will add the same amount you give",
+    "storyHeading": "Every Child Deserves a Classroom",
+    "storyEyebrow": "Education Seva",
+    "galleryHeading": "Children Who Want to Learn",
+    "gallerySub": "Representative photos of school children. Photos of the children we support will be added here.",
+    "tagText": "Education Sponsorship",
+    "type": "youth",
+    "group": "Youth",
+    "category": "Education",
+    "location": "India",
+    "status": "Ongoing",
+    "urgent": false,
+    "blurb": "Every year, bright children leave school because their families cannot pay the fees. With SikhAid Siksha you adopt a child’s tuition, ₹2,000 a month or ₹24,000 for the full year, and SikhAid adds the same amount from its side. Your gift goes twice as far.",
+    "story": [
+      "Across India, children who love to learn drop out of school every year for one reason: their parents cannot pay the tuition fees.",
+      "SikhAid Siksha lets you adopt a child’s education. Give ₹2,000 for a month, ₹2,000 every month, or ₹24,000 for the full year.",
+      "SikhAid then adds the same amount from its own side. Give ₹2,000 and ₹4,000 goes to the child’s education."
+    ],
+    "quote": "When you pay for a child’s schooling, you are not paying a fee. You are opening a door that poverty kept shut.",
+    "quoteAuthor": "SikhAid Siksha Team",
+    "raised": 0,
+    "goal": 1200000,
+    "donors": 0,
+    "days": null,
+    "tone": "#2F4A7A",
+    "img": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsikhaid-siksha-study-1796528421347.webp?alt=media&token=1103156b-1462-46bb-bbf4-3edd6390760c",
+    "cardLine": "Your support pays a child’s school fees, and SikhAid matches it.",
+    "stockPhotos": true,
+    "gallery": [
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsikhaid-siksha-study-1796528421347.webp?alt=media&token=1103156b-1462-46bb-bbf4-3edd6390760c",
+        "caption": "Two girls at their desks, working through the day’s lesson",
+        "tag": "Learning"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsikhaid-siksha-class-1796528425049.webp?alt=media&token=1cd583ef-2f64-47c0-8c77-02ac9607a273",
+        "caption": "A young girl stands up to answer in class",
+        "tag": "In Class"
+      },
+      {
+        "src": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsikhaid-siksha-uniform-1796528427249.webp?alt=media&token=d03d9da2-96f7-42c2-b026-e72a47615856",
+        "caption": "Schoolboys in uniform, happy to be in school",
+        "tag": "School Days"
+      }
+    ],
+    "storyOverride": {
+      "p1": "In a small room in a basti, a girl finishes her homework by the light of a phone torch. She is the top of her class. Next month, she may not be in school at all.\n\nAcross India, children who love to learn drop out every year for one reason: their parents cannot pay the tuition fees.\n\nA father who earns a daily wage has to choose between rent, food and school. School is always the first thing to go.\n\nWhen a child leaves the classroom, the loss is not one year. It is a whole future of better work, better health and a way out of poverty.",
+      "img1": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsikhaid-siksha-study-1796528421347.webp?alt=media&token=1103156b-1462-46bb-bbf4-3edd6390760c",
+      "img1Tag": "Learning",
+      "img1Caption": "Two girls at their desks, working through the day’s lesson",
+      "p2": "SikhAid Siksha lets you adopt a child’s education.\n\nYou choose how to give. ₹2,000 pays one month of tuition. ₹2,000 every month keeps a child in school all year. ₹24,000 pays for the full year in one go.\n\nThen SikhAid adds the same amount from its own side. If you give ₹2,000, SikhAid adds ₹2,000, and ₹4,000 goes to the child’s education.\n\nYour gift does twice the good.",
+      "img2": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsikhaid-siksha-class-1796528425049.webp?alt=media&token=1cd583ef-2f64-47c0-8c77-02ac9607a273",
+      "img2Tag": "In Class",
+      "img2Caption": "A young girl stands up to answer in class",
+      "p3": "Siksha means learning, and in Sikhi, sharing knowledge is a form of seva.\n\nThe boy who dreams of being a teacher. The girl who dreams of being a doctor. All they need is someone to keep them in the classroom.\n\nBe that someone. Adopt a child’s fees today, and SikhAid will stand beside you, rupee for rupee.",
+      "img3": "https://firebasestorage.googleapis.com/v0/b/sikhaidlandingpage.firebasestorage.app/o/v2%2Fuploads%2Fsikhaid-siksha-uniform-1796528427249.webp?alt=media&token=d03d9da2-96f7-42c2-b026-e72a47615856",
+      "img3Tag": "School Days",
+      "img3Caption": "Schoolboys in uniform, happy to be in school"
+    },
+    "statsFrom": "2026-12-06T03:41:15.180Z",
+    "createdAt": "2026-12-06T03:41:15.180Z",
+    "updatedAt": "2026-12-06T03:41:15.180Z"
+  },
+  {
+    "publishStatus": "published",
     "slug": "mission-garmahat-children",
     "title": "Mission Garmahat – Children",
     "short": "Garmahat Children",
