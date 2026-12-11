@@ -8,7 +8,6 @@ import { useLiveStats, withLive } from '@/lib/live-stats';
 import { campaigns, completed, fmt } from '@/lib/data';
 
 // Big rupee amounts in short Indian form for the stat cards: ₹2.04 Cr, ₹45.6 L.
-const shortInr = (n) => (n >= 1e7 ? `₹${(n / 1e7).toFixed(2)} Cr` : n >= 1e5 ? `₹${(n / 1e5).toFixed(1)} L` : fmt(n));
 
 export default function CampaignsPage() {
   const [query, setQuery] = useState('');
@@ -18,7 +17,6 @@ export default function CampaignsPage() {
 
   // Live: starting totals plus payments received since (lib/live-stats.js).
   const stats = useLiveStats();
-  const totalRaised = useMemo(() => campaigns.reduce((s, c) => s + withLive(c, stats).raised, 0), [stats]);
   const totalDonors = useMemo(() => campaigns.reduce((s, c) => s + withLive(c, stats).donors, 0), [stats]);
   const activeEmergencies = useMemo(() => campaigns.filter((c) => c.urgent).length, []);
 
@@ -90,9 +88,6 @@ export default function CampaignsPage() {
             </div>
             <div>
               <b>{activeEmergencies}</b>Live emergencies
-            </div>
-            <div>
-              <b>{shortInr(totalRaised)}</b>Raised this season
             </div>
             <div>
               <b>{totalDonors.toLocaleString('en-IN')}</b>Generous donors

@@ -3050,8 +3050,8 @@ dl.reg dd { margin: 0; font-weight: 800; color: var(--ink); }
 .search { flex: 1 1 260px; display: flex; align-items: center; gap: 10px; border: 1.5px solid #D3D7E6; border-radius: 12px; padding: 0 14px; min-height: 48px; }
 .search input { border: 0; outline: none; flex: 1; min-width: 0; font: inherit; font-size: 15px; background: transparent; color: var(--ink); }
 .search:focus-within { border-color: var(--indigo); }
-.hero-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 20px auto 0; width: 100%; max-width: 920px; }
-@media (max-width: 720px) { .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hero-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 20px auto 0; width: 100%; max-width: 720px; }
+@media (max-width: 720px) { .hero-stats { gap: 10px; } }
 .hero-stats div {
   background: rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(14px);

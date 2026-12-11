@@ -8,11 +8,11 @@ const IMPACT_DATA = {
     id: 'funds',
     name: 'Fund Raised',
     metricTitle: 'Transparent Funds Raised & Community Capital Deployed',
-    totalHighlight: '₹90+ Cr',
+    totalHighlight: '₹10 Cr',
     growthBadge: '↗ 2020 → 2026 Mobilised Capital',
     cards: [
       {
-        val: '90+ Cr',
+        val: '10 Cr',
         label: 'Raised',
         sub: 'Total humanitarian relief funds mobilized across India & Nepal',
         badge: 'Cumulative Capital',
@@ -40,8 +40,8 @@ const IMPACT_DATA = {
       {
         name: 'Relief Aid Funds',
         shortName: 'Relief Aid',
-        value: 38500000,
-        displayVal: '₹38.5 Cr',
+        value: 42800000,
+        displayVal: '₹4.28 Cr',
         unitBadge: 'Disaster Operations',
         summary: 'Emergency boats, food kits, water purification plants, and shelter materials.',
         locations: ['Assam Flood Basin', 'Nepal Landslide Camps', 'Bihar Embankments', 'Odisha Coastal Belts'],
@@ -50,8 +50,8 @@ const IMPACT_DATA = {
       {
         name: 'Langar Sewa Funds',
         shortName: 'Langar Sewa',
-        value: 24000000,
-        displayVal: '₹24.0 Cr',
+        value: 26700000,
+        displayVal: '₹2.67 Cr',
         unitBadge: 'Community Nutrition',
         summary: 'Mechanized community kitchens, food vans, grain procurement, and daily langar distribution.',
         locations: ['Punjab 8 Cities', 'Cuttack Central Kitchen', 'Bihar Kosi Outskirts', 'Delhi Floodplains'],
@@ -60,8 +60,8 @@ const IMPACT_DATA = {
       {
         name: 'Healthcare Funds',
         shortName: 'Healthcare',
-        value: 14200000,
-        displayVal: '₹14.2 Cr',
+        value: 15800000,
+        displayVal: '₹1.58 Cr',
         unitBadge: 'Mobile Ambulances',
         summary: 'Health on Wheels ambulances, diagnostic machinery, free medicines, and doctors.',
         locations: ['Odisha Tribal Blocks', 'Punjab Border Villages', 'Kendrapara Cyclone Belts'],
@@ -70,8 +70,8 @@ const IMPACT_DATA = {
       {
         name: 'Education Funds',
         shortName: 'Education',
-        value: 8500000,
-        displayVal: '₹8.5 Cr',
+        value: 9400000,
+        displayVal: '₹0.94 Cr',
         unitBadge: 'School Infrastructure',
         summary: 'Rebuilt rural schools, solar computer labs, student scholarships, and learning kits.',
         locations: ['Nepal Mountain School', 'Amritsar Vidya Kendra', 'Cuttack Tribal Learning Centers'],
@@ -80,8 +80,8 @@ const IMPACT_DATA = {
       {
         name: 'COVID Emergency Funds',
         shortName: 'COVID Relief',
-        value: 4800000,
-        displayVal: '₹4.8 Cr',
+        value: 5300000,
+        displayVal: '₹0.53 Cr',
         unitBadge: 'Oxygen Reserves',
         summary: 'Oxygen concentrators, cylinder refill banks, and lockdown dry ration relief.',
         locations: ['Delhi Oxygen Langar', 'Punjab Hospital Peripheries', 'Odisha Slum Relief'],
@@ -89,10 +89,10 @@ const IMPACT_DATA = {
       },
     ],
     quickStats: [
-      { val: '₹90+ Cr', label: 'Total Mobilized' },
+      { val: '₹10 Cr', label: 'Total Mobilized' },
       { val: '100%', label: 'Audited & 80G Certified' },
     ],
-    yAxisLabels: ['40 Cr', '30 Cr', '20 Cr', '10 Cr', '0'],
+    yAxisLabels: ['5 Cr', '3.75 Cr', '2.5 Cr', '1.25 Cr', '0'],
   },
 
   relief: {
